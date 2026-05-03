@@ -1,0 +1,424 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-04 00:55">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro.ru</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="2866578477">АКПП 6HP19 для BMW</category>
+    </categories>
+    <offers>
+      <offer id="260772559622744288723574295323698425292" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW 1 2006 E87 N52B30AF 24007564643 c</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd345/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_837.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_838.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_839.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_840.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_841.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 1 2006 E87 N52B30AF 24007564643</model>
+        <description>Контрактная автоматическая коробка передач 6HP19 для BMW 1 серии (E87) 2006 года с двигателем N52B30AF. Оригинальный пробег 64 291 км, подтверждённый аукционным листом</description>
+        <sales_notes>Пробег 64291 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E87</param>
+        <param name="Двигатель">N52B30AF</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007564643</param>
+        <param name="Пробег">64291 км</param>
+      </offer>
+      <offer id="78702576602567426328649802262170689240" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW 1 2006 E87 N52B30AF 24007564643</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd345/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_837.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_838.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_839.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_840.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_841.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 1 2006 E87 N52B30AF 24007564643</model>
+        <description>Оригинальная контрактная АКПП 6HP19 для BMW 1 (E87) 2006 г.в. Двигатель N52B30AF. Пробег 64 291 км, аукционный лист прилагается. Номер 24007564643. Гарантия качества</description>
+        <sales_notes>Пробег 64291 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E87</param>
+        <param name="Двигатель">N52B30AF</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007564643</param>
+        <param name="Пробег">64291 км</param>
+      </offer>
+      <offer id="299325524512370375516775253698906341982" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW 1 2006 E87 N52B30AF 24007564643 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd345/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_837.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_838.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_839.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_840.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_841.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 1 2006 E87 N52B30AF 24007564643</model>
+        <description>Контрактная коробка передач 6HP19 для BMW 1 серии E87 2006 года. Мотор N52B30AF. Пробег 64 291 км, аукционный лист из Японии. Номер 24007564643. В наличии, возможна отправка</description>
+        <sales_notes>Пробег 64291 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E87</param>
+        <param name="Двигатель">N52B30AF</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007564643</param>
+        <param name="Пробег">64291 км</param>
+      </offer>
+      <offer id="208081109127476594743941976813814066781" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW 1 2006 E87 N52B30AF 24007564643 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd345/</url>
+        <price>34999.00</price>
+        <oldprice>38498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_837.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_838.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_839.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_840.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_841.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 1 2006 E87 N52B30AF 24007564643</model>
+        <description>АКПП 6HP19 контрактная для BMW 1 (E87) 2006 г. Двигатель N52B30AF. Пробег 64 291 км, аукционный лист. Номер 24007564643. На складе в Москве, быстрая доставка.</description>
+        <sales_notes>Пробег 64291 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E87</param>
+        <param name="Двигатель">N52B30AF</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007564643</param>
+        <param name="Пробег">64291 км</param>
+      </offer>
+      <offer id="130657768141572780325754876805147043717" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW 3 2005 E90 N52B25AF c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc5a1/</url>
+        <price>39999.00</price>
+        <oldprice>43998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_949.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_950.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_951.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_952.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_953.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 3 2005 E90 N52B25AF 24007547901</model>
+        <description>Контрактная АКПП 6HP19 для BMW 3 серии E90 2005 года с двигателем N52B25AF. Оригинальный пробег 174678 км, подтвержденный аукционным листом из Японии. Номер производителя</description>
+        <sales_notes>Оригинальный пробег 174678 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E90</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2005</param>
+        <param name="Номер по производителю">24007547901</param>
+        <param name="Пробег">174678 км</param>
+      </offer>
+      <offer id="291289220684978496283004918277010240647" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW 3 2005 E90 N52B25AF с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc5a1/</url>
+        <price>39999.00</price>
+        <oldprice>43998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_949.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_950.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_951.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_952.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_953.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 3 2005 E90 N52B25AF 24007547901</model>
+        <description>Оригинальная контрактная АКПП 6HP19 от BMW 3 E90 2005. Пробег 174678 км, аукционный лист в наличии. Идеально подходит для замены.</description>
+        <sales_notes>Оригинальный пробег 174678 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E90</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2005</param>
+        <param name="Номер по производителю">24007547901</param>
+        <param name="Пробег">174678 км</param>
+      </offer>
+      <offer id="19814321788660658906043281746087846518" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW 3 2005 E90 N52B25AF заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc5a1/</url>
+        <price>39999.00</price>
+        <oldprice>43998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_949.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_950.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_951.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_952.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_953.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 3 2005 E90 N52B25AF 24007547901</model>
+        <description>Контрактная АКПП 6HP19 с BMW 3 (E90) 2005 года. Двигатель N52B25AF, номер 24007547901. Пробег 174678 км, аукционный лист прилагается.</description>
+        <sales_notes>Оригинальный пробег 174678 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E90</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2005</param>
+        <param name="Номер по производителю">24007547901</param>
+        <param name="Пробег">174678 км</param>
+      </offer>
+      <offer id="335893788418833971872092339681138659135" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW 3 2005 E90 N52B25AF купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc5a1/</url>
+        <price>39999.00</price>
+        <oldprice>43998.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_949.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_950.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_951.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_952.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_953.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 3 2005 E90 N52B25AF 24007547901</model>
+        <description>АКПП 6HP19 контрактная для BMW 3 E90 2005. Оригинальный пробег 174678 км, аукционный лист из Японии. Номер 24007547901.</description>
+        <sales_notes>Оригинальный пробег 174678 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E90</param>
+        <param name="Двигатель">N52B25AF</param>
+        <param name="Год">2005</param>
+        <param name="Номер по производителю">24007547901</param>
+        <param name="Пробег">174678 км</param>
+      </offer>
+      <offer id="22470843590676665505813745241161354556" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW Z4 2006 E85 N52B25AE c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd208/</url>
+        <price>44999.00</price>
+        <oldprice>49498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_643.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_644.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_645.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_646.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_647.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 Z4 2006 E85 N52B25AE 24007573807</model>
+        <description>Контрактная АКПП 6HP19 для BMW Z4 2006 E85 N52B25AE. Оригинальный пробег 101611 км, аукционный лист. Номер 24007573807. В наличии в Москве.</description>
+        <sales_notes>Оригинальный пробег 101611 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E85</param>
+        <param name="Двигатель">N52B25AE</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007573807</param>
+        <param name="Кросс-номера">24007564644</param>
+        <param name="Пробег">101611 км</param>
+      </offer>
+      <offer id="73142605562833855817483270023581143678" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW Z4 2006 E85 N52B25AE с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd208/</url>
+        <price>44999.00</price>
+        <oldprice>49498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_643.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_644.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_645.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_646.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_647.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 Z4 2006 E85 N52B25AE 24007573807</model>
+        <description>Контрактная АКПП 6HP19 для BMW Z4 2006 E85 N52B25AE. Оригинальный пробег 101611 км, аукционный лист. Номер 24007573807. В наличии в Москве.</description>
+        <sales_notes>Оригинальный пробег 101611 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E85</param>
+        <param name="Двигатель">N52B25AE</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007573807</param>
+        <param name="Кросс-номера">24007564644</param>
+        <param name="Пробег">101611 км</param>
+      </offer>
+      <offer id="275524485911409093470256188125257292670" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW Z4 2006 E85 N52B25AE заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd208/</url>
+        <price>44999.00</price>
+        <oldprice>49498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_643.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_644.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_645.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_646.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_647.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 Z4 2006 E85 N52B25AE 24007573807</model>
+        <description>Контрактная АКПП 6HP19 для BMW Z4 2006 E85 N52B25AE. Оригинальный пробег 101611 км, аукционный лист. Номер 24007573807. В наличии в Москве.</description>
+        <sales_notes>Оригинальный пробег 101611 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E85</param>
+        <param name="Двигатель">N52B25AE</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007573807</param>
+        <param name="Кросс-номера">24007564644</param>
+        <param name="Пробег">101611 км</param>
+      </offer>
+      <offer id="102400326601423986051629514712519401882" available="true" type="vendor.model">
+        <name>АКПП 6HP19 BMW Z4 2006 E85 N52B25AE купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd208/</url>
+        <price>44999.00</price>
+        <oldprice>49498.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>2866578477</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_643.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_644.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_645.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_646.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_647.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>6HP19 Z4 2006 E85 N52B25AE 24007573807</model>
+        <description>Контрактная АКПП 6HP19 для BMW Z4 2006 E85 N52B25AE. Оригинальный пробег 101611 км, аукционный лист. Номер 24007573807. В наличии в Москве.</description>
+        <sales_notes>Оригинальный пробег 101611 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 6HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E85</param>
+        <param name="Двигатель">N52B25AE</param>
+        <param name="Год">2006</param>
+        <param name="Номер по производителю">24007573807</param>
+        <param name="Кросс-номера">24007564644</param>
+        <param name="Пробег">101611 км</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="2866578477">
+        <url>https://cartune-euro.ru/bmw/vse-modeli/akpp-6hp19/</url>
+        <name>АКПП 6HP19 для BMW</name>
+        <description>Автоматическая коробка передач 6HP19 для BMW</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_837.jpg</picture>
+      </collection>
+      <collection id="col_260772559622744288723574295323698425292">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd345/</url>
+        <name>АКПП 6HP19 BMW 1 2006 E87 N52B30AF 24007564643 c</name>
+        <description>Контрактная автоматическая коробка передач 6HP19 для BMW 1 серии (E87) 2006 года</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_837.jpg</picture>
+      </collection>
+      <collection id="col_78702576602567426328649802262170689240">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd345/</url>
+        <name>АКПП 6HP19 BMW 1 2006 E87 N52B30AF 24007564643</name>
+        <description>Оригинальная контрактная АКПП 6HP19 для BMW 1 (E87) 2006 г.в. Двигатель N52B30AF.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_837.jpg</picture>
+      </collection>
+      <collection id="col_299325524512370375516775253698906341982">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd345/</url>
+        <name>АКПП 6HP19 BMW 1 2006 E87 N52B30AF 24007564643 заказать</name>
+        <description>Контрактная коробка передач 6HP19 для BMW 1 серии E87 2006 года. Мотор N52B30AF.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_837.jpg</picture>
+      </collection>
+      <collection id="col_208081109127476594743941976813814066781">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd345/</url>
+        <name>АКПП 6HP19 BMW 1 2006 E87 N52B30AF 24007564643 купить</name>
+        <description>АКПП 6HP19 контрактная для BMW 1 (E87) 2006 г. Двигатель N52B30AF.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/10/0010_10_837.jpg</picture>
+      </collection>
+      <collection id="col_130657768141572780325754876805147043717">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc5a1/</url>
+        <name>АКПП 6HP19 BMW 3 2005 E90 N52B25AF c доставкой</name>
+        <description>Контрактная АКПП 6HP19 для BMW 3 серии E90 2005 года с двигателем N52B25AF.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_949.jpg</picture>
+      </collection>
+      <collection id="col_291289220684978496283004918277010240647">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc5a1/</url>
+        <name>АКПП 6HP19 BMW 3 2005 E90 N52B25AF с гарантией</name>
+        <description>Оригинальная контрактная АКПП 6HP19 от BMW 3 E90 2005.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_949.jpg</picture>
+      </collection>
+      <collection id="col_19814321788660658906043281746087846518">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc5a1/</url>
+        <name>АКПП 6HP19 BMW 3 2005 E90 N52B25AF заказать</name>
+        <description>Контрактная АКПП 6HP19 с BMW 3 (E90) 2005 года.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_949.jpg</picture>
+      </collection>
+      <collection id="col_335893788418833971872092339681138659135">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc5a1/</url>
+        <name>АКПП 6HP19 BMW 3 2005 E90 N52B25AF купить</name>
+        <description>АКПП 6HP19 контрактная для BMW 3 E90 2005.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/46/0010_46_949.jpg</picture>
+      </collection>
+      <collection id="col_22470843590676665505813745241161354556">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd208/</url>
+        <name>АКПП 6HP19 BMW Z4 2006 E85 N52B25AE c доставкой</name>
+        <description>Контрактная АКПП 6HP19 для BMW Z4 2006 E85 N52B25AE.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_643.jpg</picture>
+      </collection>
+      <collection id="col_73142605562833855817483270023581143678">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd208/</url>
+        <name>АКПП 6HP19 BMW Z4 2006 E85 N52B25AE с гарантией</name>
+        <description>Контрактная АКПП 6HP19 для BMW Z4 2006 E85 N52B25AE.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_643.jpg</picture>
+      </collection>
+      <collection id="col_275524485911409093470256188125257292670">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd208/</url>
+        <name>АКПП 6HP19 BMW Z4 2006 E85 N52B25AE заказать</name>
+        <description>Контрактная АКПП 6HP19 для BMW Z4 2006 E85 N52B25AE.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_643.jpg</picture>
+      </collection>
+      <collection id="col_102400326601423986051629514712519401882">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dd208/</url>
+        <name>АКПП 6HP19 BMW Z4 2006 E85 N52B25AE купить</name>
+        <description>Контрактная АКПП 6HP19 для BMW Z4 2006 E85 N52B25AE.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/12/0010_12_643.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
